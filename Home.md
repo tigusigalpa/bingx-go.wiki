@@ -1,169 +1,178 @@
-# Welcome to the bingx-go Wiki!
+# Welcome to bingx-go!
 
-**Full-featured Golang SDK for BingX cryptocurrency exchange API v3**
+**Your Go-to SDK for trading on BingX — now with full API v3 support**
 
 [![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat-square&logo=go)](https://golang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![API v3](https://img.shields.io/badge/API-v3-blue?style=flat-square)](https://bingx-api.github.io/docs-v3/)
 
-## 🚀 What's New in v3
+Whether you're building a trading bot, analyzing market data, or managing your portfolio programmatically, this SDK has you covered. It wraps the entire BingX API in clean, idiomatic Go code that's easy to use and maintain.
 
-**Version 1.4.0** brings full BingX API v3 support with 26+ new methods and powerful trading features:
+## 🚀 Fresh in Version 1.4.0
 
-- ✅ **TWAP Orders** - Execute large orders with minimal market impact
-- ✅ **Multi-Assets Margin** - Portfolio margin across multiple positions
-- ✅ **One-Click Position Reversal** - Instantly reverse LONG↔SHORT
-- ✅ **Advanced Order Types** - TRIGGER_LIMIT, TRAILING_STOP_MARKET, TRAILING_TP_SL
-- ✅ **Enhanced Risk Management** - Position risk, income tracking, commission history
-- ✅ **Extended Market Data** - Open interest history, funding rate info, book tickers
+We've just shipped a major update with over 26 new methods. Here's what you can do now:
 
-**[📖 Read the full v3 Migration Guide](https://github.com/tigusigalpa/bingx-go/blob/main/API_V3_MIGRATION.md)**
+- **TWAP Orders** — Break up large trades into smaller pieces over time, so you don't move the market against yourself
+- **Multi-Assets Margin** — Use your entire portfolio as collateral instead of managing margin per-position
+- **One-Click Reversal** — Flip from LONG to SHORT (or back) with a single call
+- **Trailing Stops** — Set dynamic stop-losses that follow the price as it moves in your favor
+- **Better Risk Tools** — Track your P&L, commissions, and liquidation risk in real-time
+- **More Market Data** — Open interest history, funding rates, best bid/ask, and more
 
----
-
-## 📚 Documentation
-
-### Getting Started
-- **[Installation & Setup](Getting-Started)** - Install the SDK and configure your first client
-- **[Quick Start Guide](Getting-Started#quick-start)** - Create your first trading bot in 5 minutes
-- **[API v3 Features](API-v3-Features)** - Comprehensive guide to new v3 capabilities
-
-### Core Services
-- **[Market Service](Market-Service)** - Real-time prices, depth, klines, tickers, funding rates
-- **[Account Service](Account-Service)** - Balance, positions, leverage, margin, risk metrics
-- **[Trade Service](Trade-Service)** - Order management, TWAP orders, position control
-- **[Wallet Service](Wallet-Service)** - Deposits, withdrawals, transfers
-
-### Advanced Features
-- **[WebSocket Streaming](WebSocket-Service)** - Real-time market data and account updates
-- **[Error Handling](Error-Handling)** - Exception types, error codes, best practices
-- **[Sub-Account Service](Sub-Account-Service)** - Sub-account management and transfers
-- **[Copy Trading Service](Copy-Trading-Service)** - Copy trading operations
-- **[Coin-M Futures](Coin-M-Futures)** - Coin-margined perpetual futures
-- **[Advanced Features](Advanced-Features)** - Rate limiting, batch operations, testing
+Already using an older version? Don't worry — everything is backward compatible. Check out the **[Migration Guide](https://github.com/tigusigalpa/bingx-go/blob/main/API_V3_MIGRATION.md)** when you're ready to explore the new features.
 
 ---
 
-## 🎯 Quick Navigation
+## 📚 Find What You Need
 
-### By Use Case
+### Just Getting Started?
+- **[Installation & Setup](Getting-Started)** — Get up and running in a few minutes
+- **[Quick Start Guide](Getting-Started#quick-start)** — Build your first trading bot step by step
+- **[What's New in v3](API-v3-Features)** — Explore all the shiny new features
 
-**I want to...**
+### Core Functionality
+- **[Market Data](Market-Service)** — Prices, order books, candles, funding rates
+- **[Account Management](Account-Service)** — Check balances, positions, leverage settings
+- **[Trading](Trade-Service)** — Place orders, manage positions, use TWAP
+- **[Wallet Operations](Wallet-Service)** — Handle deposits, withdrawals, transfers
 
-- **Get market data** → [Market Service](Market-Service)
-- **Place orders** → [Trade Service](Trade-Service)
-- **Check my balance** → [Account Service](Account-Service)
-- **Execute large orders** → [TWAP Orders](API-v3-Features#twap-orders)
-- **Manage risk** → [Position Risk](API-v3-Features#position-risk-management)
-- **Stream real-time data** → [WebSocket Service](WebSocket-Service)
-- **Handle errors** → [Error Handling](Error-Handling)
-
-### By Experience Level
-
-**Beginner**
-1. [Installation & Setup](Getting-Started)
-2. [Quick Start Guide](Getting-Started#quick-start)
-3. [Market Service Basics](Market-Service#basic-usage)
-4. [Simple Trading](Trade-Service#basic-orders)
-
-**Intermediate**
-1. [Account Management](Account-Service)
-2. [Advanced Order Types](Trade-Service#advanced-order-types)
-3. [WebSocket Streaming](WebSocket-Service)
-4. [Error Handling](Error-Handling)
-
-**Advanced**
-1. [TWAP Orders](API-v3-Features#twap-orders)
-2. [Multi-Assets Mode](API-v3-Features#multi-assets-margin)
-3. [Position Risk Management](API-v3-Features#position-risk-management)
-4. [Batch Operations](Advanced-Features#batch-operations)
+### Going Deeper
+- **[WebSocket Streams](WebSocket-Service)** — Get real-time updates pushed to you
+- **[Handling Errors](Error-Handling)** — Deal with problems gracefully
+- **[Sub-Accounts](Sub-Account-Service)** — Manage multiple accounts under one master
+- **[Copy Trading](Copy-Trading-Service)** — Follow other traders automatically
+- **[Coin-M Futures](Coin-M-Futures)** — Trade coin-margined contracts
+- **[Pro Tips](Advanced-Features)** — Rate limiting, batching, and testing strategies
 
 ---
 
-## 📊 Feature Coverage
+## 🎯 Jump to What You Need
 
-| Feature | USDT-M | Coin-M | Spot | Status |
-|---------|--------|--------|------|--------|
-| Market Data | ✅ | ✅ | ✅ | Complete |
-| Trading | ✅ | ✅ | ⚠️ | Complete |
-| Account Management | ✅ | ✅ | ✅ | Complete |
-| WebSocket Streams | ✅ | ✅ | ✅ | Complete |
-| TWAP Orders | ✅ | ❌ | ❌ | v3 New |
-| Multi-Assets Mode | ✅ | ❌ | ❌ | v3 New |
-| Position Risk | ✅ | ✅ | N/A | v3 New |
+### "I want to..."
+
+| Goal | Where to Look |
+|------|---------------|
+| Fetch prices and charts | [Market Data](Market-Service) |
+| Place my first order | [Trading Basics](Trade-Service#basic-orders) |
+| See how much money I have | [Account Service](Account-Service) |
+| Execute a huge order without slippage | [TWAP Orders](API-v3-Features#twap-orders) |
+| Monitor my risk exposure | [Position Risk](API-v3-Features#position-risk-management) |
+| Get live price updates | [WebSocket Streams](WebSocket-Service) |
+| Figure out why something broke | [Error Handling](Error-Handling) |
+
+### Pick Your Path
+
+**New to the SDK?** Start here:
+1. [Install and configure](Getting-Started) the library
+2. Follow the [Quick Start](Getting-Started#quick-start) tutorial
+3. Learn to [fetch market data](Market-Service#basic-usage)
+4. [Place your first order](Trade-Service#basic-orders)
+
+**Ready for more?** Level up:
+1. Master [account management](Account-Service)
+2. Try [advanced order types](Trade-Service#advanced-order-types) like trailing stops
+3. Set up [WebSocket streams](WebSocket-Service) for real-time data
+4. Implement proper [error handling](Error-Handling)
+
+**Building something serious?** Go pro:
+1. Use [TWAP](API-v3-Features#twap-orders) for institutional-grade execution
+2. Enable [Multi-Assets Mode](API-v3-Features#multi-assets-margin) for better capital efficiency
+3. Build a [risk dashboard](API-v3-Features#position-risk-management)
+4. Optimize with [batch operations](Advanced-Features#batch-operations)
 
 ---
 
-## 💡 Code Examples
+## 📊 What's Supported Where?
 
-### Basic Usage
+Not every feature works on every market type. Here's the breakdown:
+
+| Feature | USDT-M Futures | Coin-M Futures | Spot |
+|---------|----------------|----------------|------|
+| Market Data | ✅ Full | ✅ Full | ✅ Full |
+| Trading | ✅ Full | ✅ Full | ⚠️ Basic |
+| Account Info | ✅ Full | ✅ Full | ✅ Full |
+| WebSockets | ✅ Full | ✅ Full | ✅ Full |
+| TWAP Orders | ✅ New in v3 | ❌ Not available | ❌ Not available |
+| Multi-Assets | ✅ New in v3 | ❌ Not available | ❌ Not available |
+| Risk Metrics | ✅ New in v3 | ✅ New in v3 | — |
+
+---
+
+## 💡 See It in Action
+
+### The Basics
+
+Here's how simple it is to get started:
 
 ```go
 import bingx "github.com/tigusigalpa/bingx-go"
 
+// Create a client with your API credentials
 client := bingx.NewClient("API_KEY", "API_SECRET")
 
-// Get BTC price
+// What's BTC trading at right now?
 price, _ := client.Market().GetLatestPrice("BTC-USDT")
 
-// Get account balance
+// How much do I have in my account?
 balance, _ := client.Account().GetBalance()
 
-// Place order
+// Let's buy some Bitcoin
 order, _ := client.Trade().CreateOrder(map[string]interface{}{
-    "symbol": "BTC-USDT",
-    "side": "BUY",
-    "type": "LIMIT",
-    "price": 50000.0,
+    "symbol":   "BTC-USDT",
+    "side":     "BUY",
+    "type":     "LIMIT",
+    "price":    50000.0,
     "quantity": 0.001,
 })
 ```
 
-### v3 Advanced Features
+### The Cool New Stuff (v3)
+
+Here's where it gets interesting:
 
 ```go
 import "github.com/tigusigalpa/bingx-go/services"
 
-// TWAP Order - Execute 10 BTC over 1 hour
+// Got a big order? Spread it out over an hour to avoid slippage
 client.Trade().PlaceTWAPOrder(map[string]interface{}{
-    "symbol": "BTC-USDT",
+    "symbol":   "BTC-USDT",
     "quantity": 10.0,
-    "duration": 3600,
-    "interval": 60,
+    "duration": 3600,  // 1 hour
+    "interval": 60,    // execute a piece every minute
 })
 
-// One-Click Position Reversal
+// Market turned against you? Flip your position instantly
 client.Trade().OneClickReversePosition("BTC-USDT", nil)
 
-// Position Risk Metrics
+// Keep an eye on your risk
 risk, _ := client.Account().GetPositionRisk(&symbol, nil)
 
-// Multi-Assets Mode
+// Use your whole portfolio as margin
 client.Trade().SwitchMultiAssetsMode(true, nil)
 ```
 
 ---
 
-## 🔗 External Resources
+## 🔗 Useful Links
 
-- **[GitHub Repository](https://github.com/tigusigalpa/bingx-go)**
-- **[BingX API v3 Documentation](https://bingx-api.github.io/docs-v3/)**
-- **[GoDoc Reference](https://pkg.go.dev/github.com/tigusigalpa/bingx-go)**
-- **[Issue Tracker](https://github.com/tigusigalpa/bingx-go/issues)**
-- **[Changelog](https://github.com/tigusigalpa/bingx-go/blob/main/CHANGELOG.md)**
+- **[Source Code](https://github.com/tigusigalpa/bingx-go)** — Star us if you find this useful!
+- **[Official BingX API Docs](https://bingx-api.github.io/docs-v3/)** — The source of truth
+- **[GoDoc](https://pkg.go.dev/github.com/tigusigalpa/bingx-go)** — Auto-generated API reference
+- **[Report a Bug](https://github.com/tigusigalpa/bingx-go/issues)** — Found something broken? Let us know
+- **[Changelog](https://github.com/tigusigalpa/bingx-go/blob/main/CHANGELOG.md)** — See what changed in each version
 
 ---
 
-## 🤝 Contributing
+## 🤝 Want to Contribute?
 
-We welcome contributions! Please see our [Contributing Guide](https://github.com/tigusigalpa/bingx-go/blob/main/CONTRIBUTING.md) for details.
+We'd love your help! Whether it's fixing a typo, adding a feature, or improving docs — all contributions are welcome. Check out our [Contributing Guide](https://github.com/tigusigalpa/bingx-go/blob/main/CONTRIBUTING.md) to get started.
 
 ---
 
 ## 📄 License
 
-MIT License - see [LICENSE](https://github.com/tigusigalpa/bingx-go/blob/main/LICENSE) for details.
+This project is MIT licensed, which means you can use it for pretty much anything. See the [LICENSE](https://github.com/tigusigalpa/bingx-go/blob/main/LICENSE) file for the legal details.
 
 ---
 
-**Last Updated**: April 2026 (v1.4.0 - API v3 Support)
+*Last updated: April 2026 • Version 1.4.0*

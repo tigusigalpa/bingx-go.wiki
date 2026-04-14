@@ -1,3 +1,5 @@
+# Getting Started
+
 Let's get you up and running with bingx-go. By the end of this guide, you'll have a working connection to BingX and be ready to fetch data or place your first trade.
 
 ## What You'll Need
@@ -13,7 +15,7 @@ Before we dive in, make sure you have:
 Grab the SDK with a single command:
 
 ```bash
-go get github.com/tigusigalpa/bingx-go
+go get github.com/tigusigalpa/bingx-go/v2
 ```
 
 Then tidy up your dependencies:
@@ -50,7 +52,7 @@ import (
     "fmt"
     "log"
     
-    bingx "github.com/tigusigalpa/bingx-go"
+    bingx "github.com/tigusigalpa/bingx-go/v2"
 )
 
 func main() {
@@ -104,8 +106,8 @@ import (
     "log"
     "os"
     
-    bingx "github.com/tigusigalpa/bingx-go"
-    "github.com/tigusigalpa/bingx-go/services"
+    bingx "github.com/tigusigalpa/bingx-go/v2"
+    "github.com/tigusigalpa/bingx-go/v2/services"
 )
 
 func main() {

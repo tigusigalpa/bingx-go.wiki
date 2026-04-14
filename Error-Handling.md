@@ -15,7 +15,7 @@ The following are the main error types you may encounter:
 Here is an example of how to handle different error types:
 
 ```go
-import "github.com/tigusigalpa/bingx-go/errors"
+import "github.com/tigusigalpa/bingx-go/v2/errors"
 
 // ...
 

@@ -8,7 +8,7 @@
 
 Whether you're building a trading bot, analyzing market data, or managing your portfolio programmatically, this SDK has you covered. It wraps the entire BingX API in clean, idiomatic Go code that's easy to use and maintain.
 
-## 🚀 Fresh in Version 1.4.0
+## 🚀 Fresh in Version 2.0.5
 
 We've just shipped a major update with over 26 new methods. Here's what you can do now:
 
@@ -105,7 +105,7 @@ Not every feature works on every market type. Here's the breakdown:
 Here's how simple it is to get started:
 
 ```go
-import bingx "github.com/tigusigalpa/bingx-go"
+import bingx "github.com/tigusigalpa/bingx-go/v2"
 
 // Create a client with your API credentials
 client := bingx.NewClient("API_KEY", "API_SECRET")
@@ -131,7 +131,7 @@ order, _ := client.Trade().CreateOrder(map[string]interface{}{
 Here's where it gets interesting:
 
 ```go
-import "github.com/tigusigalpa/bingx-go/services"
+import "github.com/tigusigalpa/bingx-go/v2/services"
 
 // Got a big order? Spread it out over an hour to avoid slippage
 client.Trade().PlaceTWAPOrder(map[string]interface{}{
@@ -157,7 +157,7 @@ client.Trade().SwitchMultiAssetsMode(true, nil)
 
 - **[Source Code](https://github.com/tigusigalpa/bingx-go)** — Star us if you find this useful!
 - **[Official BingX API Docs](https://bingx-api.github.io/docs-v3/)** — The source of truth
-- **[GoDoc](https://pkg.go.dev/github.com/tigusigalpa/bingx-go)** — Auto-generated API reference
+- **[GoDoc](https://pkg.go.dev/github.com/tigusigalpa/bingx-go/v2)** — Auto-generated API reference
 - **[Report a Bug](https://github.com/tigusigalpa/bingx-go/issues)** — Found something broken? Let us know
 - **[Changelog](https://github.com/tigusigalpa/bingx-go/blob/main/CHANGELOG.md)** — See what changed in each version
 

@@ -1,6 +1,6 @@
 # What's New in API v3
 
-Version 1.4.0 is a big one. We've added 26 new methods that bring institutional-grade features to everyone — and the best part? Your existing code keeps working exactly as before.
+Version 2.0.5 is a big one. We've added 26 new methods that bring institutional-grade features to everyone — and the best part? Your existing code keeps working exactly as before.
 
 Here's what you can do now:
 
@@ -27,7 +27,7 @@ Ever tried to buy 10 BTC at once and watched the price spike against you? That's
 ### How It Works
 
 ```go
-import bingx "github.com/tigusigalpa/bingx-go"
+import bingx "github.com/tigusigalpa/bingx-go/v2"
 
 client := bingx.NewClient(apiKey, apiSecret)
 
@@ -255,7 +255,7 @@ v3 adds three order types that let you build more sophisticated strategies.
 A trigger order that executes as a limit (not market) when the trigger price is hit. You get the automation of a trigger with the price control of a limit.
 
 ```go
-import "github.com/tigusigalpa/bingx-go/services"
+import "github.com/tigusigalpa/bingx-go/v2/services"
 
 order, err := client.Trade().CreateOrder(map[string]interface{}{
     "symbol":       "BTC-USDT",
@@ -548,7 +548,7 @@ balance, _ := client.Account().GetBalance()
 order, _ := client.Trade().CreateOrder(params)
 
 // When you're ready, start using v3 features
-import "github.com/tigusigalpa/bingx-go/services"
+import "github.com/tigusigalpa/bingx-go/v2/services"
 
 // Try a trailing stop
 order, _ := client.Trade().CreateOrder(map[string]interface{}{

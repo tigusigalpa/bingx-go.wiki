@@ -20,7 +20,7 @@ This is where the action happens. Here's everything you need to place orders, ma
 Executes immediately at whatever the current price is. Fast, but you might get slippage on large orders.
 
 ```go
-import "github.com/tigusigalpa/bingx-go/services"
+import "github.com/tigusigalpa/bingx-go/v2/services"
 
 order, err := client.Trade().CreateOrder(map[string]interface{}{
     "symbol":       "BTC-USDT",
@@ -425,7 +425,7 @@ order, _ = client.Trade().CreateOrder(map[string]interface{}{
 ### Handle Errors Properly
 
 ```go
-import "github.com/tigusigalpa/bingx-go/errors"
+import "github.com/tigusigalpa/bingx-go/v2/errors"
 
 order, err := client.Trade().CreateOrder(params)
 if err != nil {
@@ -484,8 +484,8 @@ import (
     "fmt"
     "os"
     
-    bingx "github.com/tigusigalpa/bingx-go"
-    "github.com/tigusigalpa/bingx-go/services"
+    bingx "github.com/tigusigalpa/bingx-go/v2"
+    "github.com/tigusigalpa/bingx-go/v2/services"
 )
 
 func main() {
